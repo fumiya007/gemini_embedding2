@@ -1,0 +1,6 @@
+.env
+vectors.json
+gemini-embedding-sample
+result.txt
+samples/*.jpg
+samples/videos/
