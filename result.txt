@@ -1,0 +1,593 @@
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "紳士" --type=video
+🔍 検索クエリ: "紳士"
+   対象: [video]
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.2927  ███████████
+   🎬 [動画] 車高速道路.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/車高速道路.mp4
+   ID: video_23 | 登録日時: 2026-03-15 02:33:35
+
+2. スコア: 0.2824  ███████████
+   🎬 [動画] 虎.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/虎.mp4
+   ID: video_22 | 登録日時: 2026-03-15 02:33:25
+
+3. スコア: 0.2781  ███████████
+   🎬 [動画] ビジネスマンタイピング.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/ビジネスマンタイピング.mp4
+   ID: video_15 | 登録日時: 2026-03-15 02:32:51
+
+4. スコア: 0.2766  ███████████
+   🎬 [動画] 会議.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/会議.mp4
+   ID: video_16 | 登録日時: 2026-03-15 02:32:54
+
+5. スコア: 0.2763  ███████████
+   🎬 [動画] 猫忍び足.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫忍び足.mp4
+   ID: video_19 | 登録日時: 2026-03-15 02:33:08
+
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "猫" --type=video
+🔍 検索クエリ: "猫"
+   対象: [video]
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.3322  █████████████
+   🎬 [動画] 猫忍び足.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫忍び足.mp4
+   ID: video_19 | 登録日時: 2026-03-15 02:33:08
+
+2. スコア: 0.3253  █████████████
+   🎬 [動画] 猫走る.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫走る.mp4
+   ID: video_20 | 登録日時: 2026-03-15 02:33:12
+
+3. スコア: 0.2935  ███████████
+   🎬 [動画] 虎.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/虎.mp4
+   ID: video_22 | 登録日時: 2026-03-15 02:33:25
+
+4. スコア: 0.2709  ██████████
+   🎬 [動画] 車高速道路.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/車高速道路.mp4
+   ID: video_23 | 登録日時: 2026-03-15 02:33:35
+
+5. スコア: 0.2459  █████████
+   🎬 [動画] 会議.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/会議.mp4
+   ID: video_16 | 登録日時: 2026-03-15 02:32:54
+
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "プランク" --type=video
+🔍 検索クエリ: "プランク"
+   対象: [video]
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.3862  ███████████████
+   🎬 [動画] ジムプランク.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/ジムプランク.mp4
+   ID: video_13 | 登録日時: 2026-03-15 02:32:41
+
+2. スコア: 0.2918  ███████████
+   🎬 [動画] ジム縄で鍛える.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/ジム縄で鍛える.mp4
+   ID: video_14 | 登録日時: 2026-03-15 02:32:46
+
+3. スコア: 0.2899  ███████████
+   🎬 [動画] 車高速道路.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/車高速道路.mp4
+   ID: video_23 | 登録日時: 2026-03-15 02:33:35
+
+4. スコア: 0.2796  ███████████
+   🎬 [動画] 医者女性.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/医者女性.mp4
+   ID: video_17 | 登録日時: 2026-03-15 02:32:58
+
+5. スコア: 0.2727  ██████████
+   🎬 [動画] 会議.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/会議.mp4
+   ID: video_16 | 登録日時: 2026-03-15 02:32:54
+
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "医者" --type=video
+🔍 検索クエリ: "医者"
+   対象: [video]
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.3550  ██████████████
+   🎬 [動画] 医者男性.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/医者男性.mp4
+   ID: video_18 | 登録日時: 2026-03-15 02:33:03
+
+2. スコア: 0.3396  █████████████
+   🎬 [動画] 医者女性.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/医者女性.mp4
+   ID: video_17 | 登録日時: 2026-03-15 02:32:58
+
+3. スコア: 0.2890  ███████████
+   🎬 [動画] 車高速道路.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/車高速道路.mp4
+   ID: video_23 | 登録日時: 2026-03-15 02:33:35
+
+4. スコア: 0.2642  ██████████
+   🎬 [動画] 虎.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/虎.mp4
+   ID: video_22 | 登録日時: 2026-03-15 02:33:25
+
+5. スコア: 0.2617  ██████████
+   🎬 [動画] ジム縄で鍛える.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/ジム縄で鍛える.mp4
+   ID: video_14 | 登録日時: 2026-03-15 02:32:46
+
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "動物" --type=video
+🔍 検索クエリ: "動物"
+   対象: [video]
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.3429  █████████████
+   🎬 [動画] 虎.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/虎.mp4
+   ID: video_22 | 登録日時: 2026-03-15 02:33:25
+
+2. スコア: 0.3150  ████████████
+   🎬 [動画] 猫忍び足.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫忍び足.mp4
+   ID: video_19 | 登録日時: 2026-03-15 02:33:08
+
+3. スコア: 0.2898  ███████████
+   🎬 [動画] 猫走る.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫走る.mp4
+   ID: video_20 | 登録日時: 2026-03-15 02:33:12
+
+4. スコア: 0.2748  ██████████
+   🎬 [動画] 車高速道路.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/車高速道路.mp4
+   ID: video_23 | 登録日時: 2026-03-15 02:33:35
+
+5. スコア: 0.2509  ██████████
+   🎬 [動画] 会議.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/会議.mp4
+   ID: video_16 | 登録日時: 2026-03-15 02:32:54
+
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "自転車" --type=video
+🔍 検索クエリ: "自転車"
+   対象: [video]
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.3281  █████████████
+   🎬 [動画] 自転車牧場.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/自転車牧場.mp4
+   ID: video_21 | 登録日時: 2026-03-15 02:33:20
+
+2. スコア: 0.2749  ██████████
+   🎬 [動画] 車高速道路.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/車高速道路.mp4
+   ID: video_23 | 登録日時: 2026-03-15 02:33:35
+
+3. スコア: 0.2503  ██████████
+   🎬 [動画] ジム縄で鍛える.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/ジム縄で鍛える.mp4
+   ID: video_14 | 登録日時: 2026-03-15 02:32:46
+
+4. スコア: 0.2384  █████████
+   🎬 [動画] 会議.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/会議.mp4
+   ID: video_16 | 登録日時: 2026-03-15 02:32:54
+
+5. スコア: 0.2317  █████████
+   🎬 [動画] 虎.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/虎.mp4
+   ID: video_22 | 登録日時: 2026-03-15 02:33:25
+
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "人間" --type=video
+🔍 検索クエリ: "人間"
+   対象: [video]
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.2985  ███████████
+   🎬 [動画] 車高速道路.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/車高速道路.mp4
+   ID: video_23 | 登録日時: 2026-03-15 02:33:35
+
+2. スコア: 0.2911  ███████████
+   🎬 [動画] 虎.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/虎.mp4
+   ID: video_22 | 登録日時: 2026-03-15 02:33:25
+
+3. スコア: 0.2905  ███████████
+   🎬 [動画] 医者男性.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/医者男性.mp4
+   ID: video_18 | 登録日時: 2026-03-15 02:33:03
+
+4. スコア: 0.2891  ███████████
+   🎬 [動画] 会議.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/会議.mp4
+   ID: video_16 | 登録日時: 2026-03-15 02:32:54
+
+5. スコア: 0.2874  ███████████
+   🎬 [動画] 医者女性.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/医者女性.mp4
+   ID: video_17 | 登録日時: 2026-03-15 02:32:58
+
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "走るもの" --type=video
+🔍 検索クエリ: "走るもの"
+   対象: [video]
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.3308  █████████████
+   🎬 [動画] 車高速道路.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/車高速道路.mp4
+   ID: video_23 | 登録日時: 2026-03-15 02:33:35
+
+2. スコア: 0.3189  ████████████
+   🎬 [動画] 猫走る.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫走る.mp4
+   ID: video_20 | 登録日時: 2026-03-15 02:33:12
+
+3. スコア: 0.3028  ████████████
+   🎬 [動画] ジム縄で鍛える.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/ジム縄で鍛える.mp4
+   ID: video_14 | 登録日時: 2026-03-15 02:32:46
+
+4. スコア: 0.2988  ███████████
+   🎬 [動画] 猫忍び足.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫忍び足.mp4
+   ID: video_19 | 登録日時: 2026-03-15 02:33:08
+
+5. スコア: 0.2956  ███████████
+   🎬 [動画] 虎.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/虎.mp4
+   ID: video_22 | 登録日時: 2026-03-15 02:33:25
+
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "会議" --type=video
+🔍 検索クエリ: "会議"
+   対象: [video]
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.3549  ██████████████
+   🎬 [動画] 会議.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/会議.mp4
+   ID: video_16 | 登録日時: 2026-03-15 02:32:54
+
+2. スコア: 0.3001  ████████████
+   🎬 [動画] 車高速道路.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/車高速道路.mp4
+   ID: video_23 | 登録日時: 2026-03-15 02:33:35
+
+3. スコア: 0.2756  ███████████
+   🎬 [動画] 医者男性.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/医者男性.mp4
+   ID: video_18 | 登録日時: 2026-03-15 02:33:03
+
+4. スコア: 0.2702  ██████████
+   🎬 [動画] 虎.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/虎.mp4
+   ID: video_22 | 登録日時: 2026-03-15 02:33:25
+
+5. スコア: 0.2695  ██████████
+   🎬 [動画] ビジネスマンタイピング.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/ビジネスマンタイピング.mp4
+   ID: video_15 | 登録日時: 2026-03-15 02:32:51
+
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "gentleman" --type=video
+🔍 検索クエリ: "gentleman"
+   対象: [video]
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.3066  ████████████
+   🎬 [動画] ジム縄で鍛える.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/ジム縄で鍛える.mp4
+   ID: video_14 | 登録日時: 2026-03-15 02:32:46
+
+2. スコア: 0.3011  ████████████
+   🎬 [動画] ビジネスマンタイピング.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/ビジネスマンタイピング.mp4
+   ID: video_15 | 登録日時: 2026-03-15 02:32:51
+
+3. スコア: 0.3000  ████████████
+   🎬 [動画] 車高速道路.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/車高速道路.mp4
+   ID: video_23 | 登録日時: 2026-03-15 02:33:35
+
+4. スコア: 0.2965  ███████████
+   🎬 [動画] 会議.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/会議.mp4
+   ID: video_16 | 登録日時: 2026-03-15 02:32:54
+
+5. スコア: 0.2917  ███████████
+   🎬 [動画] 猫忍び足.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫忍び足.mp4
+   ID: video_19 | 登録日時: 2026-03-15 02:33:08
+
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "医者" --type=video
+🔍 検索クエリ: "医者"
+   対象: [video]
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.3550  ██████████████
+   🎬 [動画] 医者男性.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/医者男性.mp4
+   ID: video_18 | 登録日時: 2026-03-15 02:33:03
+
+2. スコア: 0.3396  █████████████
+   🎬 [動画] 医者女性.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/医者女性.mp4
+   ID: video_17 | 登録日時: 2026-03-15 02:32:58
+
+3. スコア: 0.2890  ███████████
+   🎬 [動画] 車高速道路.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/車高速道路.mp4
+   ID: video_23 | 登録日時: 2026-03-15 02:33:35
+
+4. スコア: 0.2642  ██████████
+   🎬 [動画] 虎.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/虎.mp4
+   ID: video_22 | 登録日時: 2026-03-15 02:33:25
+
+5. スコア: 0.2617  ██████████
+   🎬 [動画] ジム縄で鍛える.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/ジム縄で鍛える.mp4
+   ID: video_14 | 登録日時: 2026-03-15 02:32:46
+
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "MRI画像" --type=video
+🔍 検索クエリ: "MRI画像"
+   対象: [video]
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.3970  ███████████████
+   🎬 [動画] 医者男性.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/医者男性.mp4
+   ID: video_18 | 登録日時: 2026-03-15 02:33:03
+
+2. スコア: 0.3320  █████████████
+   🎬 [動画] 医者女性.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/医者女性.mp4
+   ID: video_17 | 登録日時: 2026-03-15 02:32:58
+
+3. スコア: 0.3101  ████████████
+   🎬 [動画] 車高速道路.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/車高速道路.mp4
+   ID: video_23 | 登録日時: 2026-03-15 02:33:35
+
+4. スコア: 0.3013  ████████████
+   🎬 [動画] 虎.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/虎.mp4
+   ID: video_22 | 登録日時: 2026-03-15 02:33:25
+
+5. スコア: 0.2689  ██████████
+   🎬 [動画] 猫忍び足.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫忍び足.mp4
+   ID: video_19 | 登録日時: 2026-03-15 02:33:08
+
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "馬" --type=video
+🔍 検索クエリ: "馬"
+   対象: [video]
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.2729  ██████████
+   🎬 [動画] 虎.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/虎.mp4
+   ID: video_22 | 登録日時: 2026-03-15 02:33:25
+
+2. スコア: 0.2723  ██████████
+   🎬 [動画] 車高速道路.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/車高速道路.mp4
+   ID: video_23 | 登録日時: 2026-03-15 02:33:35
+
+3. スコア: 0.2707  ██████████
+   🎬 [動画] 猫忍び足.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫忍び足.mp4
+   ID: video_19 | 登録日時: 2026-03-15 02:33:08
+
+4. スコア: 0.2692  ██████████
+   🎬 [動画] 自転車牧場.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/自転車牧場.mp4
+   ID: video_21 | 登録日時: 2026-03-15 02:33:20
+
+5. スコア: 0.2646  ██████████
+   🎬 [動画] 猫走る.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫走る.mp4
+   ID: video_20 | 登録日時: 2026-03-15 02:33:12
+
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "牧場ののどかな風景" --type=video
+🔍 検索クエリ: "牧場ののどかな風景"
+   対象: [video]
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.3532  ██████████████
+   🎬 [動画] 自転車牧場.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/自転車牧場.mp4
+   ID: video_21 | 登録日時: 2026-03-15 02:33:20
+
+2. スコア: 0.2899  ███████████
+   🎬 [動画] 猫走る.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫走る.mp4
+   ID: video_20 | 登録日時: 2026-03-15 02:33:12
+
+3. スコア: 0.2774  ███████████
+   🎬 [動画] 猫忍び足.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫忍び足.mp4
+   ID: video_19 | 登録日時: 2026-03-15 02:33:08
+
+4. スコア: 0.2765  ███████████
+   🎬 [動画] 車高速道路.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/車高速道路.mp4
+   ID: video_23 | 登録日時: 2026-03-15 02:33:35
+
+5. スコア: 0.2753  ███████████
+   🎬 [動画] 虎.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/虎.mp4
+   ID: video_22 | 登録日時: 2026-03-15 02:33:25
+
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "cat"
+🔍 検索クエリ: "cat"
+   対象: すべて
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.4040  ████████████████
+   🖼️  [画像] cat1.jpg
+      パス: /home/asaifu/gemini_embedding2/samples/cat1.jpg
+   ID: image_1 | 登録日時: 2026-03-15 01:36:22
+
+2. スコア: 0.3965  ███████████████
+   🖼️  [画像] cat2.jpg
+      パス: /home/asaifu/gemini_embedding2/samples/cat2.jpg
+   ID: image_2 | 登録日時: 2026-03-15 01:36:24
+
+3. スコア: 0.3896  ███████████████
+   🖼️  [画像] cat3.jpg
+      パス: /home/asaifu/gemini_embedding2/samples/cat3.jpg
+   ID: image_3 | 登録日時: 2026-03-15 01:36:26
+
+4. スコア: 0.3747  ██████████████
+   🎬 [動画] 猫忍び足.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫忍び足.mp4
+   ID: video_19 | 登録日時: 2026-03-15 02:33:08
+
+5. スコア: 0.3735  ██████████████
+   🎬 [動画] 猫走る.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫走る.mp4
+   ID: video_20 | 登録日時: 2026-03-15 02:33:12
+
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "草原" --type=video
+🔍 検索クエリ: "草原"
+   対象: [video]
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.3216  ████████████
+   🎬 [動画] 自転車牧場.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/自転車牧場.mp4
+   ID: video_21 | 登録日時: 2026-03-15 02:33:20
+
+2. スコア: 0.3087  ████████████
+   🎬 [動画] 猫忍び足.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫忍び足.mp4
+   ID: video_19 | 登録日時: 2026-03-15 02:33:08
+
+3. スコア: 0.2993  ███████████
+   🎬 [動画] 車高速道路.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/車高速道路.mp4
+   ID: video_23 | 登録日時: 2026-03-15 02:33:35
+
+4. スコア: 0.2910  ███████████
+   🎬 [動画] 猫走る.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫走る.mp4
+   ID: video_20 | 登録日時: 2026-03-15 02:33:12
+
+5. スコア: 0.2822  ███████████
+   🎬 [動画] 虎.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/虎.mp4
+   ID: video_22 | 登録日時: 2026-03-15 02:33:25
+
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "草原"
+🔍 検索クエリ: "草原"
+   対象: すべて
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.3357  █████████████
+   🖼️  [画像] elephant1.jpg
+      パス: /home/asaifu/gemini_embedding2/samples/elephant1.jpg
+   ID: image_11 | 登録日時: 2026-03-15 01:36:45
+
+2. スコア: 0.3216  ████████████
+   🎬 [動画] 自転車牧場.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/自転車牧場.mp4
+   ID: video_21 | 登録日時: 2026-03-15 02:33:20
+
+3. スコア: 0.3087  ████████████
+   🎬 [動画] 猫忍び足.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/猫忍び足.mp4
+   ID: video_19 | 登録日時: 2026-03-15 02:33:08
+
+4. スコア: 0.3053  ████████████
+   🖼️  [画像] dog3.jpg
+      パス: /home/asaifu/gemini_embedding2/samples/dog3.jpg
+   ID: image_6 | 登録日時: 2026-03-15 01:36:33
+
+5. スコア: 0.2993  ███████████
+   🎬 [動画] 車高速道路.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/車高速道路.mp4
+   ID: video_23 | 登録日時: 2026-03-15 02:33:35
+
+asaifu@DESKTOP-CNS1ULI:~/gemini_embedding2$ go run main.go search "スーツを着た男性"
+🔍 検索クエリ: "スーツを着た男性"
+   対象: すべて
+
+クエリをベクトル化中...
+
+=== 検索結果 (上位5件) ===
+
+1. スコア: 0.3189  ████████████
+   🎬 [動画] ビジネスマンタイピング.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/ビジネスマンタイピング.mp4
+   ID: video_15 | 登録日時: 2026-03-15 02:32:51
+
+2. スコア: 0.3057  ████████████
+   🎬 [動画] 車高速道路.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/車高速道路.mp4
+   ID: video_23 | 登録日時: 2026-03-15 02:33:35
+
+3. スコア: 0.2909  ███████████
+   🎬 [動画] ジム縄で鍛える.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/ジム縄で鍛える.mp4
+   ID: video_14 | 登録日時: 2026-03-15 02:32:46
+
+4. スコア: 0.2890  ███████████
+   🖼️  [画像] human1.jpg
+      パス: /home/asaifu/gemini_embedding2/samples/human1.jpg
+   ID: image_9 | 登録日時: 2026-03-15 01:36:40
+
+5. スコア: 0.2859  ███████████
+   🎬 [動画] 医者男性.mp4
+      パス: /home/asaifu/gemini_embedding2/samples/videos/医者男性.mp4
+   ID: video_18 | 登録日時: 2026-03-15 02:33:03
